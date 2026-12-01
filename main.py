@@ -26,6 +26,7 @@ def salvar_tarefas(tarefas):
 
 # as funções abaixo vao ser as funções CRUD que vao adicionar, concluir, listar e remover tarefas :D
 
+        ## def é a declaração de metodo em python, em java seria algo tipo " public static void listarTarefas(List<Tarefa> tarefas) " ( isso se nao retornasse nada)
 def listar_tarefas(tarefas):
     print("\n--- SUAS TAREFAS ---")
     if not tarefas:
@@ -89,6 +90,7 @@ def remover_tarefa(tarefas):
 def main():
     tarefas = carregar_tarefas()
 
+    # tudo autoexplicativo aqui acredito
     while True:
         print("=== GERENCIADOR DE TAREFAS ===")
         print("1. Listar tarefas")
@@ -108,7 +110,7 @@ def main():
         elif opcao == "4":
             remover_tarefa(tarefas)
         elif opcao == "0":
-            print("Saindo... Até logo!\n")
+            print("Saindo!!!\n")
             break
         else:
             print("Opção inválida! Tente novamente.\n")
